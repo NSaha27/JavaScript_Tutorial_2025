@@ -1,0 +1,85 @@
+If you want to learn **Data Structures & Algorithms (DSA) in JavaScript**, here’s a solid list of **high-quality resources** arranged from beginner-friendly to deep-dive levels:
+
+---
+
+## **1. Beginner-Friendly (Free)**
+
+These will help you build the basics of DSA using JavaScript.
+
+* **freeCodeCamp – Data Structures in JavaScript**
+  🔗 [https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/)
+  *Covers JavaScript fundamentals, algorithms, and common data structures.*
+
+* **The Odin Project – JavaScript Path**
+  🔗 [https://www.theodinproject.com/paths/full-stack-javascript](https://www.theodinproject.com/paths/full-stack-javascript)
+  *Gives a project-based approach with some DSA concepts included.*
+
+---
+
+## **2. YouTube Playlists**
+
+If you prefer **visual learning**:
+
+* **freeCodeCamp.org – Data Structures and Algorithms in JavaScript (8 hrs)**
+  🔗 [https://www.youtube.com/watch?v=8hly31xKli0](https://www.youtube.com/watch?v=8hly31xKli0)
+  *Very comprehensive—covers complexity, sorting, searching, and more.*
+
+* **Codevolution – JavaScript DSA**
+  🔗 [https://www.youtube.com/playlist?list=PLC3y8-rFHvwg6hJ5\_\_xJ2bHqg4rrbXO2A](https://www.youtube.com/playlist?list=PLC3y8-rFHvwg6hJ5__xJ2bHqg4rrbXO2A)
+  *Explains each data structure step-by-step.*
+
+* **Kunal Kushwaha’s DSA Bootcamp** (Language-agnostic but very solid)
+  🔗 [https://www.youtube.com/watch?v=8hly31xKli0](https://www.youtube.com/watch?v=8hly31xKli0)
+  *You can follow along in JavaScript instead of Java.*
+
+---
+
+## **3. Practice Platforms**
+
+Once you learn the basics, practicing is *critical*.
+
+* **LeetCode**
+  🔗 [https://leetcode.com/](https://leetcode.com/)
+  *Filter by JavaScript and solve easy → medium → hard problems.*
+
+* **HackerRank – JavaScript DSA Challenges**
+  🔗 [https://www.hackerrank.com/domains/tutorials/10-days-of-javascript](https://www.hackerrank.com/domains/tutorials/10-days-of-javascript)
+  *Structured practice with instant feedback.*
+
+* **Codewars**
+  🔗 [https://www.codewars.com/](https://www.codewars.com/)
+  *Fun and gamified problem solving.*
+
+---
+
+## **4. Paid & In-depth Courses**
+
+If you want *structured and advanced* learning.
+
+* **Udemy – JavaScript Algorithms and Data Structures Masterclass by Colt Steele**
+  🔗 [https://www.udemy.com/course/js-algorithms-and-data-structures-masterclass/](https://www.udemy.com/course/js-algorithms-and-data-structures-masterclass/)
+  *Highly rated, beginner-to-advanced, with clear explanations.*
+
+* **Frontend Masters – Algorithms and Data Structures in JavaScript**
+  🔗 [https://frontendmasters.com/courses/algorithms/](https://frontendmasters.com/courses/algorithms/)
+  *Best for developers aiming for interviews.*
+
+---
+
+## **5. Books**
+
+* **"Data Structures and Algorithms with JavaScript" by Michael McMillan**
+  *Perfect for a detailed reference while practicing.*
+
+---
+
+💡 **Suggested Learning Flow**:
+
+1. **Start** → freeCodeCamp (learn basics + syntax in JS)
+2. **Deepen** → Codevolution or Udemy course for DSA concepts in JS
+3. **Practice daily** → LeetCode (Easy → Medium → Hard)
+4. **Revise** → Maintain a personal “DSA notes + code snippets” repo in GitHub.
+
+---
+
+If you want, I can prepare you a **90-day DSA in JavaScript learning plan** with daily topics + practice problems so you can master it step-by-step. Would you like me to create that?

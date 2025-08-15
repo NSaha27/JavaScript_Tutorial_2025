@@ -1,0 +1,187 @@
+Alright — here’s your **90-Day Data Structures & Algorithms Learning Plan in JavaScript**, step-by-step, with **daily topics + practice problems** so you can go from zero to confident problem-solver.
+
+This plan assumes **2–3 hours/day** (can be adjusted if you have more/less time).
+We’ll follow **3 phases**:
+
+* **Phase 1 (Days 1–30)** → *Fundamentals & Core Data Structures*
+* **Phase 2 (Days 31–60)** → *Advanced Data Structures & Algorithms*
+* **Phase 3 (Days 61–90)** → *Problem-Solving & Interview Prep*
+
+---
+
+## **PHASE 1 — Core JavaScript + Basic DSA (Days 1–30)**
+
+Goal → Get comfortable with JS syntax, Big-O notation, and basic data structures.
+
+### **Week 1 — JavaScript & Complexity Basics**
+
+| Day | Topic                                             | Practice                                                           |
+| --- | ------------------------------------------------- | ------------------------------------------------------------------ |
+| 1   | Variables, Data Types, Loops, Conditionals        | 5 basic loop problems (print 1–n, sum of numbers, factorial, etc.) |
+| 2   | Functions, Scope, Arrow Functions                 | Write functions for sum, reverse string, factorial                 |
+| 3   | Arrays (push, pop, shift, unshift, slice, splice) | Reverse array, find max/min                                        |
+| 4   | Strings (methods, template literals)              | Palindrome check, count vowels                                     |
+| 5   | Objects & Maps/Sets                               | Frequency counter for array elements                               |
+| 6   | **Big-O Notation** (Time/Space complexity)        | Analyze complexity of your Day 1–5 problems                        |
+| 7   | Recap + 5 mixed problems                          | freeCodeCamp “Basic JavaScript” section                            |
+
+---
+
+### **Week 2 — Recursion & Searching**
+
+| Day | Topic                    | Practice                                     |
+| --- | ------------------------ | -------------------------------------------- |
+| 8   | Recursion basics         | Factorial, Fibonacci recursion               |
+| 9   | Recursion advanced       | Flatten nested array, sum of digits          |
+| 10  | Linear Search            | Search element in array                      |
+| 11  | Binary Search            | Search in sorted array                       |
+| 12  | Binary Search variations | First/last occurrence in sorted array        |
+| 13  | Practice day             | 5 problems from LeetCode Easy (Array/String) |
+| 14  | Recap & quiz yourself    | Make flashcards for complexity               |
+
+---
+
+### **Week 3 — Sorting Algorithms**
+
+| Day | Topic            | Practice                            |
+| --- | ---------------- | ----------------------------------- |
+| 15  | Bubble Sort      | Sort numbers ascending & descending |
+| 16  | Selection Sort   | Sort list of objects by property    |
+| 17  | Insertion Sort   | Insert element in sorted array      |
+| 18  | Merge Sort       | Sort array recursively              |
+| 19  | Quick Sort       | Sort array using pivot              |
+| 20  | Count Sort       | Sort non-negative integers          |
+| 21  | Sorting practice | Solve 5 array sorting problems      |
+
+---
+
+### **Week 4 — Basic Data Structures**
+
+| Day   | Topic                                                                        | Practice                                 |
+| ----- | ---------------------------------------------------------------------------- | ---------------------------------------- |
+| 22    | Stacks (Array & Linked List impl.)                                           | Reverse string, balanced parentheses     |
+| 23    | Queues (Array & Linked List impl.)                                           | Circular queue simulation                |
+| 24    | Linked List basics                                                           | Insert, delete, traverse                 |
+| 25    | Doubly Linked List                                                           | Reverse DLL                              |
+| 26    | Hash Tables in JS                                                            | Word frequency, first non-repeating char |
+| 27    | Sets & Maps deep dive                                                        | Remove duplicates, intersection of sets  |
+| 28–30 | **Mini-project**: Implement Stack, Queue, LinkedList, HashTable from scratch | Write test cases for each                |
+
+---
+
+## **PHASE 2 — Advanced DSA (Days 31–60)**
+
+Goal → Master non-linear data structures and key algorithms.
+
+### **Week 5 — Trees**
+
+| Day | Topic                                          | Practice                |
+| --- | ---------------------------------------------- | ----------------------- |
+| 31  | Binary Trees basics                            | DFS (pre/in/post-order) |
+| 32  | BFS in Binary Tree                             | Level order traversal   |
+| 33  | Binary Search Tree (insert/search)             | Build BST from array    |
+| 34  | Delete in BST                                  | Practice deletion cases |
+| 35  | Tree height, diameter, leaf nodes              |                         |
+| 36  | Problems: Lowest Common Ancestor, Sum of nodes |                         |
+| 37  | Recap trees                                    |                         |
+
+---
+
+### **Week 6 — Heaps & Priority Queues**
+
+| Day   | Topic                                                         | Practice                    |
+| ----- | ------------------------------------------------------------- | --------------------------- |
+| 38    | Heap basics                                                   | Max/Min heap implementation |
+| 39    | Heap sort                                                     |                             |
+| 40    | Priority Queue implementation                                 |                             |
+| 41    | Problems: Kth largest/smallest                                |                             |
+| 42–43 | Heap-based problems (merge sorted arrays, sliding window max) |                             |
+| 44    | Recap heaps                                                   |                             |
+
+---
+
+### **Week 7 — Graphs**
+
+| Day   | Topic                                                 | Practice |
+| ----- | ----------------------------------------------------- | -------- |
+| 45    | Graph representation (Adj. List/Matrix)               |          |
+| 46    | DFS (recursive + iterative)                           |          |
+| 47    | BFS (shortest path in unweighted graph)               |          |
+| 48    | Dijkstra’s algorithm                                  |          |
+| 49    | Topological Sort                                      |          |
+| 50–51 | Graph problems (isConnected, detect cycle, bipartite) |          |
+| 52    | Recap graphs                                          |          |
+
+---
+
+### **Week 8 — Advanced Algorithms**
+
+| Day   | Topic                                             | Practice           |
+| ----- | ------------------------------------------------- | ------------------ |
+| 53    | Greedy algorithms                                 | Activity selection |
+| 54    | Dynamic Programming intro                         |                    |
+| 55    | DP problems: Fibonacci, Coin change               |                    |
+| 56    | DP problems: Knapsack, Longest Common Subsequence |                    |
+| 57    | Backtracking basics                               |                    |
+| 58    | Backtracking problems: N-Queens, Rat in maze      |                    |
+| 59–60 | Mixed problem solving                             |                    |
+
+---
+
+## **PHASE 3 — Interview Prep & Problem Solving (Days 61–90)**
+
+Goal → Sharpen problem-solving skills with a **LeetCode 50–100 problem set**.
+
+### **Week 9 — Arrays & Strings (LeetCode Easy/Medium)**
+
+| Day   | Practice              |
+| ----- | --------------------- |
+| 61–63 | 5 array problems/day  |
+| 64–65 | 5 string problems/day |
+| 66–67 | Mixed (array+string)  |
+| 68    | Recap tricky problems |
+
+---
+
+### **Week 10 — Hashing, Stacks, Queues**
+
+| Day   | Practice             |
+| ----- | -------------------- |
+| 69–70 | HashMap/Set problems |
+| 71–72 | Stack problems       |
+| 73–74 | Queue/Deque problems |
+| 75    | Recap                |
+
+---
+
+### **Week 11 — Trees, Graphs**
+
+| Day   | Practice         |
+| ----- | ---------------- |
+| 76–77 | Tree problems    |
+| 78–79 | Graph problems   |
+| 80–81 | Mixed tree+graph |
+
+---
+
+### **Week 12 — Final 10 Days: Mock Interviews**
+
+| Day   | Practice                                     |
+| ----- | -------------------------------------------- |
+| 82–85 | 2 timed LeetCode problems/day (medium level) |
+| 86–87 | 3 timed problems/day                         |
+| 88–89 | 4 timed problems/day                         |
+| 90    | Final review & weak area revision            |
+
+---
+
+### **Daily Practice Platforms**
+
+* **LeetCode** → Main problem-solving
+* **HackerRank** → Warm-up exercises
+* **Codewars** → Fun challenges for speed
+
+---
+
+If you want, I can also give you a **PDF version of this plan** with clickable resource links, problem lists from LeetCode, and space for tracking your progress — like a personal DSA tracker.
+Do you want me to prepare that for you?
